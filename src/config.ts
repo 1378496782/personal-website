@@ -58,16 +58,6 @@ export const profileConfig: ProfileConfig = {
 			icon: "acwing",
 			url: "https://www.acwing.com/user/myspace/index/76001/",
 		},
-		{
-			name: "RSS",
-			icon: "fa6-solid:rss",
-			url: "/rss.xml",
-		},
-		{
-			name: "Email",
-			icon: "fa6-regular:envelope",
-			url: "mailto:1378496782@qq.com",
-		},
 	],
 };
 

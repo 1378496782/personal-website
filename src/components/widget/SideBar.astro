@@ -2,6 +2,8 @@
 import type { MarkdownHeading } from "astro";
 import Categories from "./Categories.astro";
 import Profile from "./Profile.astro";
+import RecentPosts from "./RecentPosts.astro";
+import SiteAge from "./SiteAge.astro";
 import Tag from "./Tags.astro";
 
 interface Props {
@@ -18,5 +20,7 @@ const className = Astro.props.class;
     <div id="sidebar-sticky" class="transition-all duration-700 flex flex-col w-full gap-4 top-4 sticky top-4">
         <Categories class="onload-animation" style="animation-delay: 150ms"></Categories>
         <Tag class="onload-animation" style="animation-delay: 200ms"></Tag>
+        <RecentPosts class="onload-animation" style="animation-delay: 250ms"></RecentPosts>
+        <SiteAge class="onload-animation" style="animation-delay: 300ms"></SiteAge>
     </div>
 </div>
