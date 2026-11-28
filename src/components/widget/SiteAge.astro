@@ -7,7 +7,7 @@ const className = Astro.props.class;
 const style = Astro.props.style;
 ---
 <div class:list={["card-base p-4 flex items-center justify-between gap-2", className]} style={style}>
-    <div class="text-sm font-bold transition">拾光笔记</div>
+    <div class="text-sm font-bold text-neutral-900 dark:text-neutral-100 transition">拾光笔记</div>
     <div class="text-sm text-neutral-500 dark:text-neutral-400 transition">
         已运行 <span id="site-age-days" class="font-bold text-[var(--primary)]">…</span> 天
     </div>

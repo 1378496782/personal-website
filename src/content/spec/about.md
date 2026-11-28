@@ -30,7 +30,8 @@ Hi，我是 **FreeZ** 👋
 
 ## 联系我
 
-- 微信：xjtu915
+- 微信：xjtu915（扫码加我 ↓）
+  <img src="/wechat-qr.jpg" width="280" alt="微信二维码：FreeZ" />
 - GitHub：[@1378496782](https://github.com/1378496782)
 - Email：<1378496782@qq.com>
 
