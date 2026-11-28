@@ -20,9 +20,9 @@ export const siteConfig: SiteConfig = {
 		src: "assets/images/banner.jpg", // Relative to the /src directory. Relative to /public if it starts with '/'
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
-			enable: true, // Display the credit text of the banner image
-			text: "Z.AI 生成", // Credit text to be displayed
-			url: "https://z.ai", // (Optional) URL link to the original artwork or artist's page
+			enable: false, // Display the credit text of the banner image
+			text: "", // Credit text to be displayed
+			url: "", // (Optional) URL link to the original artwork or artist's page
 		},
 	},
 	toc: {

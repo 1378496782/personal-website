@@ -24,7 +24,6 @@ pnpm new-post # 新建文章脚手架
 
 - **构建 bug 修复**：`src/styles/markdown.css` 头部有一行 `@import './main.css';`，是修 Fuwari 上游 issue #528/#766 的间歇性构建失败（`link` class does not exist）。升级主题时注意保留。
 - 站名「拾光笔记」，作者署名 FreeZ。网站不放个人手机号等敏感信息（邮箱可以放）。
-- AI 生成图片保留右下角 Z.AI 水印（当署名用），不做裁剪。
 
 ## 部署（已上线 2026-11-14）
 
