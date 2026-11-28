@@ -1,6 +1,6 @@
 # Personal Website — 拾光笔记
 
-FreeZ的个人网站「拾光笔记」：复盘、方案、分享。简介：把踩过的坑变成路标，把解决过的问题变成经验。基于 [Fuwari](https://github.com/saicaca/fuwari) 主题（Astro 5 + Svelte + Tailwind）。
+FreeZ 的个人网站「拾光笔记」：复盘、方案、分享。简介：把踩过的坑变成路标，把解决过的问题变成经验。基于 [Fuwari](https://github.com/saicaca/fuwari) 主题（Astro 5 + Svelte + Tailwind）。
 
 ## 常用命令
 
@@ -23,7 +23,7 @@ pnpm new-post # 新建文章脚手架
 ## 已知事项
 
 - **构建 bug 修复**：`src/styles/markdown.css` 头部有一行 `@import './main.css';`，是修 Fuwari 上游 issue #528/#766 的间歇性构建失败（`link` class does not exist）。升级主题时注意保留。
-- 站名「FreeZ 的小站」，作者署名 FreeZ。网站不放个人手机号/邮箱等敏感信息。
+- 站名「拾光笔记」，作者署名 FreeZ。网站不放个人手机号等敏感信息（邮箱可以放）。
 
 ## 部署（已上线 2026-11-14）
 
