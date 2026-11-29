@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <linearGradient id="axis" gradientUnits="userSpaceOnUse" x1="60" x2="736" y1="0" y2="0">
+      <stop offset="0" stop-color="#3b82c4"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="799" height="329" rx="16" fill="none" stroke="#e3e8ef"/>
+
+  <text x="400" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">先分清：这个决定能不能撤回？</text>
+
+  <!-- 轴 -->
+  <line x1="60" y1="96" x2="728" y2="96" stroke="url(#axis)" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text x="60" y="80" font-size="16" fill="#3b82c4">可逆</text>
+  <text x="740" y="80" text-anchor="end" font-size="16" fill="#d97706">不可逆</text>
+
+  <!-- 左 -->
+  <rect x="40" y="124" width="340" height="170" rx="14" fill="#eaf3fb" stroke="#3b82c4" stroke-width="2"/>
+  <text x="210" y="164" text-anchor="middle" font-size="22" font-weight="700" fill="#1e5f96">快做快改</text>
+  <text x="210" y="196" text-anchor="middle" font-size="16" fill="#4b5563">错了也只损失点时间</text>
+  <g font-size="16" fill="#1e5f96">
+    <rect x="64" y="222" width="92" height="36" rx="18" fill="#ffffff" stroke="#9cc3e6"/>
+    <text x="110" y="246" text-anchor="middle">换技术栈</text>
+    <rect x="166" y="222" width="80" height="36" rx="18" fill="#ffffff" stroke="#9cc3e6"/>
+    <text x="206" y="246" text-anchor="middle">试副业</text>
+    <rect x="256" y="222" width="100" height="36" rx="18" fill="#ffffff" stroke="#9cc3e6"/>
+    <text x="306" y="246" text-anchor="middle">学新东西</text>
+  </g>
+
+  <!-- 右 -->
+  <rect x="420" y="124" width="340" height="170" rx="14" fill="#fdf3e4" stroke="#d97706" stroke-width="2"/>
+  <text x="590" y="164" text-anchor="middle" font-size="22" font-weight="700" fill="#9a5205">慢一点，多问人</text>
+  <text x="590" y="196" text-anchor="middle" font-size="16" fill="#4b5563">走出去就很难回头</text>
+  <g font-size="16" fill="#9a5205">
+    <rect x="440" y="222" width="64" height="36" rx="18" fill="#ffffff" stroke="#f0bf7a"/>
+    <text x="472" y="246" text-anchor="middle">城市</text>
+    <rect x="512" y="222" width="64" height="36" rx="18" fill="#ffffff" stroke="#f0bf7a"/>
+    <text x="544" y="246" text-anchor="middle">伴侣</text>
+    <rect x="584" y="222" width="64" height="36" rx="18" fill="#ffffff" stroke="#f0bf7a"/>
+    <text x="616" y="246" text-anchor="middle">孩子</text>
+    <rect x="656" y="222" width="88" height="36" rx="18" fill="#ffffff" stroke="#f0bf7a"/>
+    <text x="700" y="246" text-anchor="middle">大额负债</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b82c4"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="799" height="379" rx="16" fill="none" stroke="#e3e8ef"/>
+
+  <text x="400" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">价值在往哪边挪</text>
+
+  <!-- 左：会写代码 -->
+  <rect x="40" y="76" width="290" height="264" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="185" y="116" text-anchor="middle" font-size="22" font-weight="700" fill="#6b7280">会写代码</text>
+  <g font-size="17" fill="#6b7280">
+    <text x="78" y="160">· 写样板代码</text>
+    <text x="78" y="196">· 查接口、补单测</text>
+    <text x="78" y="232">· 照着需求实现功能</text>
+  </g>
+  <rect x="105" y="276" width="160" height="38" rx="19" fill="#e5e7eb"/>
+  <text x="185" y="301" text-anchor="middle" font-size="16" fill="#6b7280">↓ 会继续贬值</text>
+
+  <!-- 中间箭头 -->
+  <line x1="344" y1="208" x2="452" y2="208" stroke="#3b82c4" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="398" y="194" text-anchor="middle" font-size="15" fill="#3b82c4">AI 接手</text>
+
+  <!-- 右：对结果负责 -->
+  <rect x="470" y="76" width="290" height="264" rx="14" fill="#eaf3fb" stroke="#3b82c4" stroke-width="2"/>
+  <text x="615" y="116" text-anchor="middle" font-size="22" font-weight="700" fill="#1e5f96">对结果负责</text>
+  <g font-size="17" fill="#1f2937">
+    <text x="508" y="156">· 定义真正要解决的问题</text>
+    <text x="508" y="190">· 权衡不同方案</text>
+    <text x="508" y="224">· 验收 AI 交回的东西</text>
+  </g>
+  <text x="508" y="258" font-size="17" fill="#1f2937">· 出了事能担责</text>
+  <rect x="535" y="276" width="160" height="38" rx="19" fill="#3b82c4"/>
+  <text x="615" y="301" text-anchor="middle" font-size="16" fill="#ffffff">↑ 越来越值钱</text>
+</svg>
