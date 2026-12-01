@@ -5,6 +5,8 @@ description: "从想法、调研、选型到部署上线，记录「拾光笔记
 tags: ["建站", "Astro", "Cloudflare", "复盘"]
 category: 复盘
 draft: false
+image: "./cover.jpg"
+imagePosition: "50% 58%"
 ---
 
 上一篇文章说了[为什么要开这个博客](/posts/hello-world/)，这篇来复盘**它本身是怎么被搭出来的**——从想法到 https://xjtuzfw.top 可访问，前后不到一天。把过程摊开写，一方面是给自己留档，另一方面：如果你也想搭一个自己的站，这篇基本可以当攻略抄。

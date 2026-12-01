@@ -5,6 +5,8 @@ description: "关于这个小站的定位、内容规划，以及为什么选择
 tags: ["随笔", "开站"]
 category: 分享
 draft: false
+image: "hello-world-cover.jpg"
+imagePosition: "48% 80%"
 ---
 
 想了很久要不要开一个自己的博客，今天终于把第一篇文章发出去了。
