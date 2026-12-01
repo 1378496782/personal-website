@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b82c4"/>
+    </marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="799" height="429" rx="16" fill="none" stroke="#e3e8ef"/>
+
+  <text x="400" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">它的全部家当：一个定时器、一段脚本、一个状态文件</text>
+
+  <!-- 顶排：主流程 -->
+  <rect x="36" y="88" width="170" height="100" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="121" y="124" text-anchor="middle" font-size="20" font-weight="700" fill="#374151">launchd</text>
+  <text x="121" y="152" text-anchor="middle" font-size="15" fill="#4b5563">每 60 秒叫醒一次脚本</text>
+  <text x="121" y="176" text-anchor="middle" font-size="14" fill="#6b7280">开机自启，系统自带</text>
+
+  <line x1="206" y1="138" x2="282" y2="138" stroke="#3b82c4" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="248" y="128" text-anchor="middle" font-size="14" fill="#3b82c4">叫醒</text>
+
+  <rect x="290" y="88" width="220" height="100" rx="14" fill="#eaf3fb" stroke="#3b82c4" stroke-width="2"/>
+  <text x="400" y="124" text-anchor="middle" font-size="20" font-weight="700" fill="#1e5f96">eyecare.sh</text>
+  <text x="400" y="152" text-anchor="middle" font-size="14" fill="#1e5f96">醒来 → 检查 → 该提醒就提醒</text>
+  <text x="400" y="176" text-anchor="middle" font-size="14" fill="#4b5563">然后退出，不常驻</text>
+
+  <line x1="510" y1="138" x2="586" y2="138" stroke="#3b82c4" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="550" y="128" text-anchor="middle" font-size="13" fill="#3b82c4">满 20 分钟</text>
+
+  <rect x="594" y="88" width="170" height="100" rx="14" fill="#fdf3e4" stroke="#d97706" stroke-width="2"/>
+  <text x="679" y="124" text-anchor="middle" font-size="20" font-weight="700" fill="#9a5205">系统通知</text>
+  <text x="679" y="152" text-anchor="middle" font-size="14" fill="#9a5205">看 6 米外，眨眼 20 秒</text>
+  <text x="679" y="176" text-anchor="middle" font-size="14" fill="#4b5563">带一声提示音</text>
+
+  <!-- 脚本与三张卡之间的连线 -->
+  <path d="M400,188 V218" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M148,218 H652" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <line x1="148" y1="218" x2="148" y2="260" stroke="#94a3b8" stroke-width="2" marker-end="url(#ahg)"/>
+  <line x1="400" y1="218" x2="400" y2="260" stroke="#94a3b8" stroke-width="2" marker-end="url(#ahg)"/>
+  <line x1="652" y1="218" x2="652" y2="260" stroke="#94a3b8" stroke-width="2" marker-end="url(#ahg)"/>
+  <text x="156" y="244" font-size="13" fill="#64748b">读</text>
+  <text x="408" y="244" font-size="13" fill="#64748b">读写</text>
+  <text x="660" y="244" font-size="13" fill="#64748b">写</text>
+
+  <!-- 底排：输入 / 记忆 / 输出 -->
+  <rect x="36" y="262" width="224" height="108" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>
+  <rect x="50" y="274" width="44" height="22" rx="11" fill="#94a3b8"/>
+  <text x="72" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">输入</text>
+  <text x="50" y="320" font-size="16" font-weight="700" fill="#1f2937">键鼠空闲了多久</text>
+  <text x="50" y="340" font-size="13" fill="#4b5563" font-family="'SF Mono',Menlo,Consolas,monospace">ioreg -c IOHIDSystem</text>
+  <text x="50" y="358" font-size="13" fill="#6b7280">静止满 2 分钟 = 在休息</text>
+
+  <rect x="288" y="262" width="224" height="108" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>
+  <rect x="302" y="274" width="44" height="22" rx="11" fill="#3b82c4"/>
+  <text x="324" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">记忆</text>
+  <text x="302" y="320" font-size="16" font-weight="700" fill="#1f2937">状态文件 since</text>
+  <text x="302" y="340" font-size="13" fill="#4b5563">起点时间 + 是否在休息</text>
+  <text x="302" y="358" font-size="13" fill="#6b7280">一共 13 字节，脚本的唯一记忆</text>
+
+  <rect x="540" y="262" width="224" height="108" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>
+  <rect x="554" y="274" width="44" height="22" rx="11" fill="#d97706"/>
+  <text x="576" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">输出</text>
+  <text x="554" y="320" font-size="16" font-weight="700" fill="#1f2937">提醒日志</text>
+  <text x="554" y="340" font-size="13" fill="#4b5563" font-family="'SF Mono',Menlo,Consolas,monospace">EyeCare2020.log</text>
+  <text x="554" y="358" font-size="13" fill="#6b7280">每提醒一次记一行</text>
+
+  <text x="400" y="406" text-anchor="middle" font-size="15" fill="#4b5563">脚本不常驻，跑完就退出。它「记得」的只有状态文件里的两个数：起点时间、是否在休息。</text>
+</svg>

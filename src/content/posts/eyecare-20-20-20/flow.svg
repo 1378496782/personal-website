@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 672" width="800" height="672" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b82c4"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="672" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="799" height="671" rx="16" fill="none" stroke="#e3e8ef"/>
+
+  <text x="400" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">每 60 秒醒来一次，只做这几步判断</text>
+
+  <!-- 起点 -->
+  <rect x="100" y="66" width="600" height="38" rx="19" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="400" y="90" text-anchor="middle" font-size="15" fill="#1e3a8a">launchd 叫醒脚本：读出现在时间 now、键鼠空闲时长 idle</text>
+  <line x1="400" y1="104" x2="400" y2="132" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+
+  <!-- 1 状态文件 -->
+  <rect x="100" y="136" width="300" height="64" rx="12" fill="#ffffff" stroke="#3b82c4" stroke-width="1.6"/>
+  <text x="250" y="163" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">状态文件读得出吗？</text>
+  <text x="250" y="186" text-anchor="middle" font-size="13" fill="#6b7280">第一次运行 / 文件损坏 / 时间被往回拨</text>
+
+  <line x1="400" y1="168" x2="464" y2="168" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="432" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#3b82c4">否</text>
+
+  <rect x="470" y="136" width="300" height="64" rx="12" fill="#fdf3e4" stroke="#d97706" stroke-width="1.6"/>
+  <rect x="712" y="125" width="58" height="22" rx="11" fill="#d97706"/>
+  <text x="741" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">坑 ①</text>
+  <text x="620" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#9a5205">起点设为现在，马上写盘</text>
+  <text x="620" y="189" text-anchor="middle" font-size="13" fill="#9a5205">不写盘 = 每次都从头计，永远不提醒</text>
+
+  <path d="M620,200 V222 H250" stroke="#3b82c4" stroke-width="2" fill="none"/>
+  <line x1="250" y1="200" x2="250" y2="242" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+
+  <!-- 2 是否在休息 -->
+  <rect x="100" y="246" width="300" height="64" rx="12" fill="#ffffff" stroke="#3b82c4" stroke-width="1.6"/>
+  <text x="250" y="273" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">键鼠静止满 2 分钟了吗？</text>
+  <text x="250" y="296" text-anchor="middle" font-size="13" fill="#6b7280">看视频、开会不动鼠标，也算休息</text>
+
+  <line x1="400" y1="278" x2="464" y2="278" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="432" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#3b82c4">是</text>
+
+  <rect x="470" y="246" width="300" height="64" rx="12" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.6"/>
+  <text x="620" y="276" text-anchor="middle" font-size="16" font-weight="700" fill="#6b7280">记下「在休息」，退出</text>
+  <text x="620" y="298" text-anchor="middle" font-size="13" fill="#6b7280">不提醒，等人回来再重新计时</text>
+
+  <line x1="250" y1="310" x2="250" y2="352" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="262" y="336" font-size="14" font-weight="700" fill="#3b82c4">否</text>
+
+  <!-- 3 刚回来 -->
+  <rect x="100" y="356" width="300" height="64" rx="12" fill="#ffffff" stroke="#3b82c4" stroke-width="1.6"/>
+  <text x="250" y="383" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">上一轮标记的是「在休息」？</text>
+  <text x="250" y="406" text-anchor="middle" font-size="13" fill="#6b7280">说明人刚刚离开过</text>
+
+  <line x1="400" y1="388" x2="464" y2="388" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="432" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#3b82c4">是</text>
+
+  <rect x="470" y="356" width="300" height="64" rx="12" fill="#fdf3e4" stroke="#d97706" stroke-width="1.6"/>
+  <rect x="712" y="345" width="58" height="22" rx="11" fill="#d97706"/>
+  <text x="741" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">坑 ②</text>
+  <text x="620" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#9a5205">刚回来：起点设为现在，退出</text>
+  <text x="620" y="409" text-anchor="middle" font-size="13" fill="#9a5205">这一轮不提醒，从 0 开始计</text>
+
+  <line x1="250" y1="420" x2="250" y2="462" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="262" y="446" font-size="14" font-weight="700" fill="#3b82c4">否</text>
+
+  <!-- 4 满 20 分钟 -->
+  <rect x="100" y="466" width="300" height="64" rx="12" fill="#ffffff" stroke="#3b82c4" stroke-width="1.6"/>
+  <text x="250" y="493" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">距起点满 20 分钟了吗？</text>
+  <text x="250" y="516" text-anchor="middle" font-size="13" fill="#6b7280">now − since ≥ 1200 秒</text>
+
+  <line x1="400" y1="498" x2="464" y2="498" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="432" y="490" text-anchor="middle" font-size="14" font-weight="700" fill="#3b82c4">否</text>
+
+  <rect x="470" y="466" width="300" height="64" rx="12" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.6"/>
+  <text x="620" y="496" text-anchor="middle" font-size="16" font-weight="700" fill="#6b7280">什么都不做，退出</text>
+  <text x="620" y="518" text-anchor="middle" font-size="13" fill="#6b7280">等下一分钟再看</text>
+
+  <line x1="250" y1="530" x2="250" y2="572" stroke="#3b82c4" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="262" y="556" font-size="14" font-weight="700" fill="#3b82c4">是</text>
+
+  <!-- 终点 -->
+  <rect x="100" y="576" width="300" height="64" rx="12" fill="#3b82c4"/>
+  <text x="250" y="604" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">发通知 + 提示音</text>
+  <text x="250" y="626" text-anchor="middle" font-size="14" fill="#eff6ff">起点重置为现在，写盘，日志记一行</text>
+</svg>

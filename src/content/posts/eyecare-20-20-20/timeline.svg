@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect x="0" y="0" width="800" height="400" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="799" height="399" rx="16" fill="none" stroke="#e3e8ef"/>
+
+  <text x="400" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">一轮 20 分钟是怎么算的</text>
+
+  <!-- 时间轴：12:00 → 12:40，每分钟 17.5px -->
+  <line x1="60" y1="92" x2="760" y2="92" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g stroke="#cbd5e1" stroke-width="1.5">
+    <line x1="60" y1="92" x2="60" y2="98"/><line x1="147.5" y1="92" x2="147.5" y2="98"/>
+    <line x1="235" y1="92" x2="235" y2="98"/><line x1="322.5" y1="92" x2="322.5" y2="98"/>
+    <line x1="410" y1="92" x2="410" y2="98"/><line x1="497.5" y1="92" x2="497.5" y2="98"/>
+    <line x1="585" y1="92" x2="585" y2="98"/><line x1="672.5" y1="92" x2="672.5" y2="98"/>
+    <line x1="760" y1="92" x2="760" y2="98"/>
+  </g>
+  <g font-size="12" fill="#64748b" text-anchor="middle">
+    <text x="60" y="82">12:00</text><text x="147.5" y="82">12:05</text><text x="235" y="82">12:10</text>
+    <text x="322.5" y="82">12:15</text><text x="410" y="82">12:20</text><text x="497.5" y="82">12:25</text>
+    <text x="585" y="82">12:30</text><text x="672.5" y="82">12:35</text><text x="760" y="82">12:40</text>
+  </g>
+
+  <!-- A：一直在用电脑 -->
+  <text x="60" y="130" font-size="15" font-weight="700" fill="#1f2937">A · 一直在用电脑</text>
+  <rect x="60" y="140" width="360" height="36" rx="8" fill="#eaf3fb" stroke="#3b82c4" stroke-width="1.5"/>
+  <g stroke="#9cc3e6" stroke-width="1.5">
+    <line x1="77.5" y1="144" x2="77.5" y2="150"/><line x1="95" y1="144" x2="95" y2="150"/>
+    <line x1="112.5" y1="144" x2="112.5" y2="150"/><line x1="130" y1="144" x2="130" y2="150"/>
+    <line x1="147.5" y1="144" x2="147.5" y2="150"/><line x1="165" y1="144" x2="165" y2="150"/>
+    <line x1="182.5" y1="144" x2="182.5" y2="150"/><line x1="200" y1="144" x2="200" y2="150"/>
+    <line x1="217.5" y1="144" x2="217.5" y2="150"/><line x1="235" y1="144" x2="235" y2="150"/>
+    <line x1="252.5" y1="144" x2="252.5" y2="150"/><line x1="270" y1="144" x2="270" y2="150"/>
+    <line x1="287.5" y1="144" x2="287.5" y2="150"/><line x1="305" y1="144" x2="305" y2="150"/>
+    <line x1="322.5" y1="144" x2="322.5" y2="150"/><line x1="340" y1="144" x2="340" y2="150"/>
+    <line x1="357.5" y1="144" x2="357.5" y2="150"/><line x1="375" y1="144" x2="375" y2="150"/>
+    <line x1="392.5" y1="144" x2="392.5" y2="150"/>
+  </g>
+  <text x="240" y="164" text-anchor="middle" font-size="14" fill="#1e5f96">计时中 · 每分钟检查一次</text>
+  <line x1="60" y1="176" x2="60" y2="184" stroke="#3b82c4" stroke-width="2"/>
+  <line x1="420" y1="176" x2="420" y2="184" stroke="#3b82c4" stroke-width="2"/>
+  <rect x="30" y="184" width="60" height="20" rx="10" fill="#3b82c4"/>
+  <text x="60" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">通知</text>
+  <text x="98" y="198" font-size="12" fill="#4b5563">12:00:00 弹出，起点此刻重置</text>
+  <rect x="390" y="184" width="60" height="20" rx="10" fill="#3b82c4"/>
+  <text x="420" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">通知</text>
+  <text x="458" y="198" font-size="12" fill="#4b5563">12:20:35 第二条</text>
+
+  <!-- B：中途离开 -->
+  <text x="60" y="240" font-size="15" font-weight="700" fill="#1f2937">B · 中途离开了</text>
+  <text x="200" y="240" font-size="12" fill="#9a5205">12:08 人离开</text>
+  <text x="322.5" y="240" font-size="12" fill="#1e5f96">12:15 回来</text>
+
+  <rect x="60" y="250" width="140" height="36" rx="8" fill="#eaf3fb" stroke="#3b82c4" stroke-width="1.5"/>
+  <text x="130" y="274" text-anchor="middle" font-size="14" fill="#1e5f96">在用电脑</text>
+  <rect x="200" y="250" width="122.5" height="36" rx="8" fill="#fdf3e4" stroke="#d97706" stroke-width="1.5"/>
+  <text x="261" y="274" text-anchor="middle" font-size="12" fill="#9a5205">算休息，计时清零</text>
+  <rect x="322.5" y="250" width="365" height="36" rx="8" fill="#eaf3fb" stroke="#3b82c4" stroke-width="1.5"/>
+  <g stroke="#9cc3e6" stroke-width="1.5">
+    <line x1="340" y1="254" x2="340" y2="260"/><line x1="357.5" y1="254" x2="357.5" y2="260"/>
+    <line x1="375" y1="254" x2="375" y2="260"/><line x1="392.5" y1="254" x2="392.5" y2="260"/>
+    <line x1="410" y1="254" x2="410" y2="260"/><line x1="427.5" y1="254" x2="427.5" y2="260"/>
+    <line x1="445" y1="254" x2="445" y2="260"/><line x1="462.5" y1="254" x2="462.5" y2="260"/>
+    <line x1="480" y1="254" x2="480" y2="260"/><line x1="497.5" y1="254" x2="497.5" y2="260"/>
+    <line x1="515" y1="254" x2="515" y2="260"/><line x1="532.5" y1="254" x2="532.5" y2="260"/>
+    <line x1="550" y1="254" x2="550" y2="260"/><line x1="567.5" y1="254" x2="567.5" y2="260"/>
+    <line x1="585" y1="254" x2="585" y2="260"/><line x1="602.5" y1="254" x2="602.5" y2="260"/>
+    <line x1="620" y1="254" x2="620" y2="260"/><line x1="637.5" y1="254" x2="637.5" y2="260"/>
+    <line x1="655" y1="254" x2="655" y2="260"/><line x1="672.5" y1="254" x2="672.5" y2="260"/>
+  </g>
+  <text x="506" y="274" text-anchor="middle" font-size="14" fill="#1e5f96">回来后从 0 重新计</text>
+  <line x1="60" y1="286" x2="60" y2="294" stroke="#3b82c4" stroke-width="2"/>
+  <line x1="687.5" y1="286" x2="687.5" y2="294" stroke="#3b82c4" stroke-width="2"/>
+  <rect x="30" y="294" width="60" height="20" rx="10" fill="#3b82c4"/>
+  <text x="60" y="308" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">通知</text>
+  <text x="98" y="308" font-size="12" fill="#4b5563">12:00:00 弹出</text>
+  <rect x="657.5" y="294" width="60" height="20" rx="10" fill="#3b82c4"/>
+  <text x="687.5" y="308" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">通知</text>
+  <text x="649.5" y="308" text-anchor="end" font-size="12" fill="#4b5563">12:35:50 第二条 = 回来时刻 + 20 分钟</text>
+
+  <!-- 注 -->
+  <text x="60" y="350" font-size="14" fill="#4b5563">通知一弹出，计时就重置了。脚本发完就退出，不知道你什么时候点掉它。</text>
+  <text x="60" y="376" font-size="14" fill="#4b5563">每 60 秒才检查一次，所以实际间隔是 20~21 分钟。日志实测：14:37:35 → 14:57:36，20 分 01 秒。</text>
+</svg>
