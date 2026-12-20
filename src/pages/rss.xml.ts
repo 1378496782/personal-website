@@ -1,3 +1,4 @@
+import path from "node:path";
 import rss from "@astrojs/rss";
 import { getSortedPosts } from "@utils/content-utils";
 import { url } from "@utils/url-utils";
@@ -7,6 +8,12 @@ import sanitizeHtml from "sanitize-html";
 import { siteConfig } from "@/config";
 
 const parser = new MarkdownIt();
+// MarkdownIt doesn't resolve relative diagrams through Astro's asset pipeline.
+const diagrams = import.meta.glob<string>("/src/content/posts/**/*.svg", {
+	eager: true,
+	query: "?url&no-inline",
+	import: "default",
+});
 
 function stripInvalidXmlChars(str: string): string {
 	return str.replace(
@@ -34,6 +41,21 @@ export async function GET(context: APIContext) {
 				link: url(`/posts/${post.slug}/`),
 				content: sanitizeHtml(parser.render(cleanedContent), {
 					allowedTags: sanitizeHtml.defaults.allowedTags.concat(["img"]),
+					transformTags: {
+						img(tagName, attribs) {
+							const src = attribs.src;
+							if (src?.startsWith("./") && context.site) {
+								const key = path.posix.join(
+									"/src/content/posts",
+									path.posix.dirname(post.id),
+									src,
+								);
+								const asset = diagrams[key];
+								if (asset) attribs.src = new URL(asset, context.site).href;
+							}
+							return { tagName, attribs };
+						},
+					},
 				}),
 			};
 		}),
