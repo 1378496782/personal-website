@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="438" viewBox="0 0 720 438" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">两条隧道，影响同一台 Mac</title>
+  <desc id="desc">两套网络配置都可能影响连接过程。日志能说明出现过超时，无法单独定责。</desc>
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#2259AF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-g" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#445F74" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-t" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#007462" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="436" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">两条隧道，影响同一台 Mac</text>
+  <g transform="translate(115 129) scale(1.06)">
+  <path d="M-34 31V-12H-10V31M-10 -12V-32H29V31M-42 31H42" stroke="#007462" stroke-width="3" fill="#DDF5EA" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -20h4M15 -20h4M-23 -2.0h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -7h4M15 -7h4M-23 7.75h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 6h4M15 6h4M-23 17.5h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 31V18H16V31" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="115" y="203" text-anchor="middle" font-size="28" font-weight="700" fill="#007462">飞连</text>
+  <g transform="translate(605 129) scale(1.06)">
+  <circle cx="0" cy="0" r="32" fill="#E4EEFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M0 -32C-22 -14 -22 14 0 32C22 14 22 -14 0 -32 M-30 -10H30M-30 10H30" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="605" y="203" text-anchor="middle" font-size="28" font-weight="700" fill="#2259AF">快连</text>
+  <rect x="228" y="86" width="264" height="142" rx="16" fill="#FFFFFF" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="360" y="127" text-anchor="middle" font-size="27" font-weight="650" fill="#172F48">系统路由</text>
+  <path d="M254 155H466" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="198" text-anchor="middle" font-size="27" font-weight="650" fill="#172F48">DNS 解析</text>
+  <path d="M161 138Q189 138 193 120H219" stroke="#007462" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-t)"/>
+  <path d="M559 138Q531 138 527 120H501" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <path d="M161 147Q184 147 194 185H219" stroke="#007462" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-t)"/>
+  <path d="M559 147Q536 147 526 185H501" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <path d="M34 253H686" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="297" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">快连建立连接时，可能卡在哪一步？</text>
+  <text x="125" y="354" text-anchor="middle" font-size="28" font-weight="700" fill="#172F48">查地址</text>
+  <text x="125" y="401" text-anchor="middle" font-size="24" font-weight="500" fill="#B95326">解析超时</text>
+  <text x="360" y="354" text-anchor="middle" font-size="28" font-weight="700" fill="#172F48">选路径</text>
+  <text x="360" y="401" text-anchor="middle" font-size="24" font-weight="500" fill="#445F74">路径可能变化</text>
+  <text x="595" y="354" text-anchor="middle" font-size="28" font-weight="700" fill="#172F48">连服务器</text>
+  <text x="595" y="401" text-anchor="middle" font-size="24" font-weight="500" fill="#B95326">超时或被拒</text>
+  <path d="M199 344h84" stroke="#445F74" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-g)"/>
+  <path d="M434 344h84" stroke="#445F74" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-g)"/>
+</svg>

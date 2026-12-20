@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="423" viewBox="0 0 720 423" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">同一个账号，两端各有一份配置</title>
+  <desc id="desc">订阅用于更新线路配置，客户端按自己的规则使用节点。</desc>
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#2259AF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="421" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">同一个账号，两端各有一份配置</text>
+  <g transform="translate(116 125) scale(0.86)">
+  <rect x="-36" y="-23" width="72" height="25" rx="5" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M-25 -10H-5" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="21" cy="-10" r="4" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <rect x="-36" y="8" width="72" height="25" rx="5" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M-25 21H-5" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="21" cy="21" r="4" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <path d="M-27 -24L-20 -32H20L27 -24" stroke="#2259AF" stroke-width="3" fill="#E4EEFF" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="116" y="197" text-anchor="middle" font-size="26" font-weight="700" fill="#2259AF">WannaFlix</text>
+  <path d="M176 125H296" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <text x="235" y="105" text-anchor="middle" font-size="23" font-weight="500" fill="#2259AF">订阅</text>
+  <g transform="translate(360 126) scale(1.08)">
+  <path d="M-26 -36H8L26 -18V36H-26Z" stroke="#2259AF" stroke-width="3" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 -36V-18H26" stroke="#2259AF" stroke-width="3" fill="#E4EEFF" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-14 -5H13M-14 8H13M-14 21H4" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="360" y="197" text-anchor="middle" font-size="26" font-weight="650" fill="#172F48">节点列表</text>
+  <path d="M412 125H546" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <text x="480" y="105" text-anchor="middle" font-size="23" font-weight="500" fill="#2259AF">选用</text>
+  <g transform="translate(604 125) scale(0.96)">
+  <path d="M0 34 Q-44 -10 -18 -29Q0 -41 18 -29Q44 -10 0 34Z" stroke="#2259AF" stroke-width="3" fill="#E4EEFF" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-8" r="10" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  </g>
+  <text x="604" y="197" text-anchor="middle" font-size="26" font-weight="700" fill="#2259AF">当前节点</text>
+  <path d="M30 226H690" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(88 277) scale(0.84)">
+  <rect x="-42" y="-32" width="84" height="55" rx="5" fill="#FFFFFF" stroke="#007462" stroke-width="3"/>
+  <path d="M-42 23L-55 31H55L42 23Z" stroke="#007462" stroke-width="3" fill="#DDF5EA" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-10 -5L-2 3L13 -12" stroke="#007462" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="160" y="287" text-anchor="start" font-size="25" font-weight="600" fill="#172F48">Mac</text>
+  <text x="348" y="287" text-anchor="middle" font-size="25" font-weight="650" fill="#172F48">Clash Verge</text>
+  <text x="674" y="287" text-anchor="end" font-size="24" font-weight="600" fill="#007462">Simple 配置带规则</text>
+  <g transform="translate(88 361) scale(0.84)">
+  <rect x="-20" y="-37" width="40" height="74" rx="7" fill="#FFFFFF" stroke="#007462" stroke-width="3"/>
+  <path d="M-6 -30H6M-5 30H5M-9 0L-2 7L10 -6" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="160" y="371" text-anchor="start" font-size="25" font-weight="600" fill="#172F48">iPhone</text>
+  <text x="348" y="371" text-anchor="middle" font-size="25" font-weight="650" fill="#172F48">小火箭</text>
+  <text x="674" y="371" text-anchor="end" font-size="24" font-weight="600" fill="#007462">本地 default.conf</text>
+</svg>

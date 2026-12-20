@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">同样用一年，差多少钱？</title>
+  <desc id="desc">四种年支出统一从零起画。价格会随官网标价和汇率变化。</desc>
+  <rect x="1" y="1" width="718" height="410" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">同样用一年，差多少钱？</text>
+  <text x="34" y="93" text-anchor="start" font-size="24" font-weight="500" fill="#445F74">人民币估算，按首月实付比例折算</text>
+  <text x="197" y="162" text-anchor="end" font-size="25" font-weight="550" fill="#172F48">快连原套餐</text>
+  <rect x="225" y="138" width="149.03" height="30" rx="6" fill="#687F96" stroke="none" stroke-width="2"/>
+  <text x="677" y="163" text-anchor="end" font-size="28" font-weight="700" fill="#172F48">¥360</text>
+  <text x="197" y="227" text-anchor="end" font-size="25" font-weight="550" fill="#172F48">新套餐年付</text>
+  <rect x="225" y="203" width="241.34" height="30" rx="6" fill="#007462" stroke="none" stroke-width="2"/>
+  <text x="677" y="228" text-anchor="end" font-size="28" font-weight="700" fill="#172F48">¥583</text>
+  <text x="197" y="292" text-anchor="end" font-size="25" font-weight="550" fill="#172F48">半年付两次</text>
+  <rect x="225" y="268" width="287.29" height="30" rx="6" fill="#638ED0" stroke="none" stroke-width="2"/>
+  <text x="677" y="293" text-anchor="end" font-size="28" font-weight="700" fill="#172F48">¥694</text>
+  <text x="197" y="357" text-anchor="end" font-size="25" font-weight="550" fill="#172F48">按月付十二次</text>
+  <rect x="225" y="333" width="344.0" height="30" rx="6" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <text x="677" y="358" text-anchor="end" font-size="28" font-weight="700" fill="#172F48">¥831</text>
+  <path d="M225 120V381" stroke="#BDCCDE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

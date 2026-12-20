@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="594" viewBox="0 0 720 594" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">两个 Chrome，各自怎么走？</title>
+  <desc id="desc">工作浏览器遵循系统路由，独立浏览器使用本机代理，Clash 再按目的地址决定直连或使用节点。</desc>
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#2259AF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-g" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#445F74" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-t" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#007462" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="592" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">两个 Chrome，各自怎么走？</text>
+  <g transform="translate(158 137) scale(1.18)">
+  <rect x="-51" y="-35" width="102" height="70" rx="8" fill="#FFFFFF" stroke="#007462" stroke-width="3"/>
+  <path d="M-50 -14H50" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="-40" cy="-24" r="2.8" fill="#007462" stroke="none" stroke-width="2"/>
+  <circle cx="-30" cy="-24" r="2.8" fill="#007462" stroke="none" stroke-width="2"/>
+  <circle cx="-20" cy="-24" r="2.8" fill="#007462" stroke="none" stroke-width="2"/>
+  <rect x="-41" y="-4" width="28" height="28" rx="4" fill="#DDF5EA" stroke="none" stroke-width="2"/>
+  <path d="M-5 0H38M-5 11H27M-5 22H13" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="158" y="226" text-anchor="middle" font-size="28" font-weight="700" fill="#007462">工作 Chrome</text>
+  <g transform="translate(503 137) scale(1.18)">
+  <rect x="-51" y="-35" width="102" height="70" rx="8" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M-50 -14H50" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="-40" cy="-24" r="2.8" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <circle cx="-30" cy="-24" r="2.8" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <circle cx="-20" cy="-24" r="2.8" fill="#2259AF" stroke="none" stroke-width="2"/>
+  <rect x="-41" y="-4" width="28" height="28" rx="4" fill="#E4EEFF" stroke="none" stroke-width="2"/>
+  <path d="M-5 0H38M-5 11H27M-5 22H13" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="503" y="226" text-anchor="middle" font-size="28" font-weight="700" fill="#2259AF">外网 Chrome</text>
+  <path d="M305 89V545" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9"/>
+  <path d="M158 247V309" stroke="#007462" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-t)"/>
+  <path d="M503 247V309" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <rect x="62" y="320" width="192" height="82" rx="16" fill="#DDF5EA" stroke="none" stroke-width="2"/>
+  <text x="158" y="354" text-anchor="middle" font-size="26" font-weight="650" fill="#007462">系统路由</text>
+  <text x="158" y="386" text-anchor="middle" font-size="23" font-weight="500" fill="#007462">飞连在线</text>
+  <rect x="346" y="320" width="314" height="82" rx="16" fill="#E4EEFF" stroke="none" stroke-width="2"/>
+  <text x="503" y="354" text-anchor="middle" font-size="26" font-weight="650" fill="#2259AF">Clash 按规则判断</text>
+  <text x="503" y="386" text-anchor="middle" font-size="23" font-weight="500" fill="#2259AF">127.0.0.1:7897</text>
+  <path d="M158 410V464" stroke="#007462" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-t)"/>
+  <path d="M503 410V421Q503 435 483 435H422Q401 435 401 453V464" stroke="#445F74" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-g)"/>
+  <path d="M503 410V421Q503 435 523 435H584Q605 435 605 453V464" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <g transform="translate(158 499) scale(0.74)">
+  <path d="M-34 31V-12H-10V31M-10 -12V-32H29V31M-42 31H42" stroke="#007462" stroke-width="3" fill="#DDF5EA" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -20h4M15 -20h4M-23 -2.0h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -7h4M15 -7h4M-23 7.75h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 6h4M15 6h4M-23 17.5h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 31V18H16V31" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="158" y="562" text-anchor="middle" font-size="26" font-weight="650" fill="#007462">内网办公</text>
+  <rect x="331.0" y="476" width="140" height="46" rx="23" fill="#E4EAF0" stroke="none" stroke-width="2"/>
+  <text x="401" y="508" text-anchor="middle" font-size="25" font-weight="650" fill="#172F48">直连</text>
+  <text x="401" y="562" text-anchor="middle" font-size="26" font-weight="600" fill="#172F48">百度</text>
+  <rect x="526.0" y="476" width="158" height="46" rx="23" fill="#E4EEFF" stroke="none" stroke-width="2"/>
+  <text x="605" y="508" text-anchor="middle" font-size="25" font-weight="650" fill="#2259AF">机场节点</text>
+  <text x="605" y="562" text-anchor="middle" font-size="25" font-weight="650" fill="#2259AF">X / YouTube</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="526" viewBox="0 0 720 526" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">四个方案，怎么选？</title>
+  <desc id="desc">按浏览器分流、维护成本和平台许可做选择。</desc>
+  <rect x="1" y="1" width="718" height="524" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">四个方案，怎么选？</text>
+  <g transform="translate(113 118) scale(0.68)">
+  <rect x="-34" y="-19" width="68" height="38" rx="19" fill="#E4EEFF" stroke="#172F48" stroke-width="3"/>
+  <circle cx="14" cy="0" r="12" fill="#172F48" stroke="none" stroke-width="2"/>
+  </g>
+  <text x="113" y="168" text-anchor="middle" font-size="24" font-weight="650" fill="#172F48">续费快连</text>
+  <text x="218" y="127" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">能只接管一个浏览器吗？</text>
+  <text x="218" y="166" text-anchor="start" font-size="23" font-weight="500" fill="#445F74">当时的 Mac 版不支持按应用选。</text>
+  <path d="M32 187H688" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(113 227) scale(0.68)">
+  <rect x="-36" y="-23" width="72" height="25" rx="5" fill="#FFFFFF" stroke="#172F48" stroke-width="3"/>
+  <path d="M-25 -10H-5" stroke="#172F48" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="21" cy="-10" r="4" fill="#172F48" stroke="none" stroke-width="2"/>
+  <rect x="-36" y="8" width="72" height="25" rx="5" fill="#FFFFFF" stroke="#172F48" stroke-width="3"/>
+  <path d="M-25 21H-5" stroke="#172F48" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="21" cy="21" r="4" fill="#172F48" stroke="none" stroke-width="2"/>
+  <path d="M-27 -24L-20 -32H20L27 -24" stroke="#172F48" stroke-width="3" fill="#E4EEFF" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="113" y="277" text-anchor="middle" font-size="24" font-weight="650" fill="#172F48">租 VPS</text>
+  <text x="218" y="236" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">谁负责服务器和线路？</text>
+  <text x="218" y="275" text-anchor="start" font-size="23" font-weight="500" fill="#445F74">得自己维护，换个出口也可能出问题。</text>
+  <path d="M32 296H688" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(113 336) scale(0.68)">
+  <path d="M-23 21C-45 21 -44 -10 -24 -10C-20 -38 17 -38 22 -13C45 -14 47 21 24 21Z" stroke="#172F48" stroke-width="3" fill="#E4EEFF" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-9 3L0 -6L9 3M0 -5V13" stroke="#172F48" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="113" y="386" text-anchor="middle" font-size="24" font-weight="650" fill="#172F48">Cloudflare</text>
+  <text x="218" y="345" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">免费额度能拿来做代理吗？</text>
+  <text x="218" y="384" text-anchor="start" font-size="23" font-weight="500" fill="#445F74">这类用途需要平台书面许可。</text>
+  <rect x="17" y="410" width="686" height="104" rx="16" fill="#DDF5EA" stroke="none" stroke-width="2"/>
+  <g transform="translate(113 445) scale(0.68)">
+  <path d="M-37 0H-19Q-6 0 0 -16Q4 -27 16 -27H37M-19 0Q-6 0 0 16Q4 27 16 27H37" stroke="#007462" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 -36L37 -27L27 -18M27 18L37 27L27 36" stroke="#007462" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="113" y="495" text-anchor="middle" font-size="24" font-weight="650" fill="#007462">订阅 + Clash</text>
+  <text x="218" y="454" text-anchor="start" font-size="26" font-weight="650" fill="#007462">能只代理一个浏览器实例吗？</text>
+  <text x="218" y="493" text-anchor="start" font-size="23" font-weight="500" fill="#007462">可以单独指定浏览器，线路交给服务商。</text>
+</svg>

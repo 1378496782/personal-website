@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="453" viewBox="0 0 720 453" role="img" aria-labelledby="title desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title id="title">同一轮实测，四个页面都返回 200</title>
+  <desc id="desc">Mac 使用规则模式，系统代理和 TUN 关闭。HTTP 状态仅代表当次页面请求。</desc>
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#2259AF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-g" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#445F74" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-t" viewBox="0 0 14 14" refX="11" refY="7" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M2 2 L10 7 L2 12" fill="none" stroke="#007462" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="451" rx="20" fill="#F6F9FD" stroke="#D5E1ED" stroke-width="2"/>
+  <text x="34" y="54" text-anchor="start" font-size="32" font-weight="700" fill="#172F48">同一轮实测，四个页面都返回 200</text>
+  <g transform="translate(62 111) scale(0.62)">
+  <path d="M-34 31V-12H-10V31M-10 -12V-32H29V31M-42 31H42" stroke="#007462" stroke-width="3" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -20h4M15 -20h4M-23 -2.0h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 -7h4M15 -7h4M-23 7.75h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1 6h4M15 6h4M-23 17.5h3" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 31V18H16V31" stroke="#007462" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="108" y="120" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">办公页面</text>
+  <path d="M244 111H304" stroke="#007462" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-t)"/>
+  <text x="330" y="120" text-anchor="start" font-size="26" font-weight="600" fill="#007462">飞连</text>
+  <circle cx="593" cy="111" r="15" fill="#007462" stroke="none" stroke-width="2"/>
+  <path d="M586 111l5 5l9 -11" stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="626" y="121" text-anchor="start" font-size="27" font-weight="650" fill="#007462">200</text>
+  <path d="M34 144H686" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(62 177) scale(0.62)">
+  <circle cx="0" cy="0" r="32" fill="#FFFFFF" stroke="#445F74" stroke-width="3"/>
+  <path d="M0 -32C-22 -14 -22 14 0 32C22 14 22 -14 0 -32 M-30 -10H30M-30 10H30" stroke="#445F74" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="108" y="186" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">百度</text>
+  <path d="M244 177H304" stroke="#445F74" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-g)"/>
+  <text x="330" y="186" text-anchor="start" font-size="26" font-weight="600" fill="#445F74">直连</text>
+  <circle cx="593" cy="177" r="15" fill="#007462" stroke="none" stroke-width="2"/>
+  <path d="M586 177l5 5l9 -11" stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="626" y="187" text-anchor="start" font-size="27" font-weight="650" fill="#007462">200</text>
+  <path d="M34 210H686" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(62 243) scale(0.62)">
+  <circle cx="0" cy="0" r="32" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M0 -32C-22 -14 -22 14 0 32C22 14 22 -14 0 -32 M-30 -10H30M-30 10H30" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="108" y="252" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">X</text>
+  <path d="M244 243H304" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <text x="330" y="252" text-anchor="start" font-size="26" font-weight="600" fill="#2259AF">Daily Usage 1</text>
+  <circle cx="593" cy="243" r="15" fill="#007462" stroke="none" stroke-width="2"/>
+  <path d="M586 243l5 5l9 -11" stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="626" y="253" text-anchor="start" font-size="27" font-weight="650" fill="#007462">200</text>
+  <path d="M34 276H686" stroke="#D5E1ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(62 309) scale(0.62)">
+  <circle cx="0" cy="0" r="32" fill="#FFFFFF" stroke="#2259AF" stroke-width="3"/>
+  <path d="M0 -32C-22 -14 -22 14 0 32C22 14 22 -14 0 -32 M-30 -10H30M-30 10H30" stroke="#2259AF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="108" y="318" text-anchor="start" font-size="26" font-weight="650" fill="#172F48">YouTube</text>
+  <path d="M244 309H304" stroke="#2259AF" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-b)"/>
+  <text x="330" y="318" text-anchor="start" font-size="26" font-weight="600" fill="#2259AF">Daily Usage 1</text>
+  <circle cx="593" cy="309" r="15" fill="#007462" stroke="none" stroke-width="2"/>
+  <path d="M586 309l5 5l9 -11" stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="626" y="319" text-anchor="start" font-size="27" font-weight="650" fill="#007462">200</text>
+  <rect x="20" y="354" width="680" height="80" rx="14" fill="#E6EDF7" stroke="none" stroke-width="2"/>
+  <text x="43" y="404" text-anchor="start" font-size="25" font-weight="600" fill="#172F48">系统代理</text>
+  <rect x="176" y="376" width="66" height="36" rx="18" fill="#899BAB" stroke="none" stroke-width="2"/>
+  <circle cx="194" cy="394" r="14" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+  <text x="258" y="403" text-anchor="start" font-size="24" font-weight="600" fill="#445F74">关</text>
+  <path d="M350 371V417" stroke="#C4D3E4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="383" y="404" text-anchor="start" font-size="25" font-weight="600" fill="#172F48">虚拟网卡</text>
+  <rect x="516" y="376" width="66" height="36" rx="18" fill="#899BAB" stroke="none" stroke-width="2"/>
+  <circle cx="534" cy="394" r="14" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+  <text x="598" y="403" text-anchor="start" font-size="24" font-weight="600" fill="#445F74">关</text>
+</svg>
