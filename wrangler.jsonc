@@ -1,0 +1,8 @@
+{
+  "name": "personal-website",
+  "compatibility_date": "2026-12-16",
+  "keep_vars": true,
+  "assets": {
+    "directory": "./dist"
+  }
+}
