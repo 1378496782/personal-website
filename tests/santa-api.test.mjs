@@ -118,7 +118,7 @@ test("both caps and unavailable storage stop before inference", async () => {
 	assert.equal((await post()).status, 503);
 	assert.equal(calls.length, 0);
 });
-test("invalid plans and upstream errors return a generic error", async () => {
+test("invalid plans and upstream errors are distinguished without raw content", async () => {
 	const { post } = setup();
 	const bad = { ...variants[0], hats: [{ ...variants[0].hats[0], width: 8 }] };
 	for (const content of [
@@ -133,6 +133,35 @@ test("invalid plans and upstream errors return a generic error", async () => {
 				: Response.json({ choices: [{ message: { content } }] }),
 		);
 		assert.equal(r.status, 502);
-		assert.deepEqual(await r.json(), { error: "model" });
+		assert.deepEqual(
+			await r.json(),
+			content === null
+				? { error: "model", stage: "provider", status: 401 }
+				: { error: "model", stage: "format" },
+		);
+	}
+});
+
+test("only numeric provider codes are forwarded, never upstream messages", async () => {
+	const { post } = setup();
+	for (const code of ["1210", 1305, "do not echo", ["1305"]]) {
+		const r = await post("plan", { image }, {}, () =>
+			Response.json({ error: { code, message: "private" } }, { status: 400 }),
+		);
+		const expected = { error: "model", stage: "provider", status: 400 };
+		if (code === "1210" || code === 1305) expected.code = Number(code);
+		assert.deepEqual(await r.json(), expected);
+	}
+});
+test("network and timeout failures return distinct stages without error text", async () => {
+	const { post } = setup();
+	for (const name of ["TimeoutError", "TypeError"]) {
+		const r = await post("plan", { image }, {}, () => {
+			throw new DOMException("private", name);
+		});
+		assert.deepEqual(await r.json(), {
+			error: "model",
+			stage: name === "TimeoutError" ? "timeout" : "network",
+		});
 	}
 });

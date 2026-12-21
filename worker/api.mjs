@@ -91,45 +91,43 @@ async function readInput(request, review) {
 	return { ticket, images: [image, ...previews], geometry };
 }
 
-async function design(input, key, fetchModel) {
+async function requestDesign(input, key, fetchModel) {
 	const text = input.geometry
 		? "图2和图3是两款试戴预览。检查是否悬空、遮眼、出界或材质不符。满意则保留，只调整有问题的款。完整输出两款及理由。首次参数为" +
 			JSON.stringify(input.geometry)
 		: "请根据头像和下方素材设计两款。";
-	const response = await fetchModel(
-		"https://open.bigmodel.cn/api/paas/v4/chat/completions",
-		{
-			method: "POST",
-			redirect: "error",
-			signal: AbortSignal.timeout(30000),
-			headers: {
-				"Content-Type": "application/json",
-				Authorization: `Bearer ${key}`,
-			},
-			body: JSON.stringify({
-				model: "glm-5.3-flash",
-				thinking: { type: "disabled" },
-				temperature: 0.25,
-				max_tokens: 1800,
-				response_format: { type: "json_object" },
-				messages: [
-					{ role: "system", content: RULES },
-					{
-						role: "user",
-						content: [
-							{ type: "text", text },
-							...input.images.map((url) => ({
-								type: "image_url",
-								image_url: { url },
-							})),
-						],
-					},
-				],
-			}),
+	return fetchModel("https://open.bigmodel.cn/api/paas/v4/chat/completions", {
+		method: "POST",
+		redirect: "error",
+		signal: AbortSignal.timeout(30000),
+		headers: {
+			"Content-Type": "application/json",
+			Authorization: `Bearer ${key}`,
 		},
-	);
-	if (!response.ok) throw Error();
-	const { choices } = await response.json();
+		body: JSON.stringify({
+			model: "glm-5.3-flash",
+			thinking: { type: "disabled" },
+			temperature: 0.25,
+			max_tokens: 1800,
+			response_format: { type: "json_object" },
+			messages: [
+				{ role: "system", content: RULES },
+				{
+					role: "user",
+					content: [
+						{ type: "text", text },
+						...input.images.map((url) => ({
+							type: "image_url",
+							image_url: { url },
+						})),
+					],
+				},
+			],
+		}),
+	});
+}
+
+function readDesign({ choices }) {
 	const raw = choices[0].message.content
 		.trim()
 		.replace(/^```(?:json)?\s*|\s*```$/gi, "");
@@ -147,8 +145,8 @@ export async function handle(request, env, fetchModel = fetch) {
 		return reply(403, { error: "origin" });
 	if (request.headers.get("Content-Type")?.split(";")[0] !== "application/json")
 		return reply(415, { error: "format" });
-	if (!env.SANTA_BIGMODEL_API_KEY || !env.SANTA_QUOTA)
-		return reply(503, { error: "unavailable" });
+	const key = env.SANTA_BIGMODEL_API_KEY?.trim();
+	if (!key || !env.SANTA_QUOTA) return reply(503, { error: "unavailable" });
 	let input;
 	try {
 		input = await readInput(request, review);
@@ -175,14 +173,36 @@ export async function handle(request, env, fetchModel = fetch) {
 	} catch {
 		return reply(503, { error: "unavailable" });
 	}
+	let response;
 	try {
-		const variants = await design(
-			input,
-			env.SANTA_BIGMODEL_API_KEY,
-			fetchModel,
-		);
+		response = await requestDesign(input, key, fetchModel);
+	} catch (e) {
+		const timeout = e?.name === "TimeoutError" || e?.name === "AbortError";
+		return reply(502, {
+			error: "model",
+			stage: timeout ? "timeout" : "network",
+		});
+	}
+	// Forward only diagnostic codes. Provider messages can contain user data.
+	const result = await response.json().catch(() => null);
+	if (!response.ok || result?.error) {
+		const code = result?.error?.code;
+		const diagnostic = {
+			error: "model",
+			stage: "provider",
+			status: response.status,
+		};
+		if (
+			(typeof code === "string" || typeof code === "number") &&
+			/^1[0-3][0-9]{2}$/.test(String(code))
+		)
+			diagnostic.code = Number(code);
+		return reply(502, diagnostic);
+	}
+	try {
+		const variants = readDesign(result);
 		return reply(200, review ? { variants } : { variants, ticket });
 	} catch {
-		return reply(502, { error: "model" });
+		return reply(502, { error: "model", stage: "format" });
 	}
 }
