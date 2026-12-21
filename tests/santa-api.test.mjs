@@ -165,3 +165,18 @@ test("network and timeout failures return distinct stages without error text", a
 		});
 	}
 });
+test("Worker refuses redirects without requesting the next location", async () => {
+	const { post } = setup();
+	const modes = [];
+	const response = await post("plan", { image }, {}, (_url, init) => {
+		modes.push(init.redirect);
+		return Response.redirect("https://example.invalid/next", 307);
+	});
+	assert.deepEqual(modes, ["manual"]);
+	assert.equal(response.status, 502);
+	assert.deepEqual(await response.json(), {
+		error: "model",
+		stage: "provider",
+		status: 307,
+	});
+});

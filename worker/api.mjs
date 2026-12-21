@@ -98,7 +98,8 @@ async function requestDesign(input, key, fetchModel) {
 		: "请根据头像和下方素材设计两款。";
 	return fetchModel("https://open.bigmodel.cn/api/paas/v4/chat/completions", {
 		method: "POST",
-		redirect: "error",
+		// This compatibility date supports manual mode. Reject redirects as non-2xx.
+		redirect: "manual",
 		signal: AbortSignal.timeout(30000),
 		headers: {
 			"Content-Type": "application/json",
